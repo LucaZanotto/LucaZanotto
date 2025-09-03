@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Luca Zanotto — Portfolio</title>
+    <meta name="description" content="Laureando magistrale in Bioingegneria dell'Informazione al Politecnico di Milano. Interessi: Machine Learning e Gait Analysis." />
+    <meta property="og:title" content="Portfolio — Luca Zanotto" />
+    <meta property="og:description" content="Laureando magistrale in Bioingegneria dell'Informazione al Politecnico di Milano. Interessi: Machine Learning e Gait Analysis." />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="img/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css" />
+    
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="left-group">
+        <a class="logo" href="#home">LZ</a>
+
+        <!-- Qui mettiamo il selettore lingua -->
+        <div class="lang-switch">
+          <a href="index.html" class="lang-btn" aria-label="Italiano">
+            <img src="img/flags/it.svg" alt="Italiano" />
+          </a>
+          <a href="index-en.html" class="lang-btn" aria-label="English">
+            <img src="img/flags/gb.svg" alt="English" />
+          </a>
+          <a href="index-es.html" class="lang-btn" aria-label="Español">
+            <img src="img/flags/es.svg" alt="Español" />
+          </a>
+        </div>
+      </div>
+
+      <nav id="nav" class="nav">
+        <a href="#about">Chi sono</a>
+        <a href="#education">Studi</a>
+        <a href="#projects">Progetti</a>
+        <a href="#contact">Contatti</a>
+        <a class="cv" href="docs/LucaZanotto_CV.pdf" download>Scarica CV</a>
+      </nav>
+
+      <button id="menuBtn" class="menu-btn" aria-expanded="false" aria-controls="nav" aria-label="Apri menu">☰</button>
+    </header>
+
+
+    <main id="home">
+      <section class="hero">
+        <div class="hero-text">
+          <h1>Ciao, sono <span class="accent">Luca Zanotto</span></h1>
+          <p class="subtitle">Laureando magistrale in <strong>Bioingegneria dell'Informazione</strong> al </strong>Politecnico di MIlano</strong> con interesse per <strong>Machine Learning</strong> e <strong>Gait Analysis</strong>.</p>
+          <div class="cta">
+            <a class="btn primary" href="#projects">Guarda i progetti</a>
+            <a class="btn" href="#contact">Contattami</a>
+          </div>
+        </div>
+        <div class="hero-img" aria-hidden="true"></div>
+ <!--   <div class="hero-img">
+          <img src="img/mia-foto.jpg" alt="Foto di Luca Zanotto" />
+        </div>-->
+      </section>
+      <section id="about" class="section">
+        <h2>Chi sono</h2>
+        <p>
+            Sono un ingegnere biomedico con una forte passione per il <strong>machine learning</strong> e le sue applicazioni in ambito medico e sportivo. Mi interessa in particolare lo studio del <strong>movimento umano</strong>, con l’obiettivo di integrare competenze ingegneristiche e strumenti di analisi avanzata per supportare la prevenzione degli infortuni, il miglioramento delle prestazioni e lo sviluppo di soluzioni innovative per la salute e il benessere.
+        </p>
+        <p>
+            Durante il mio percorso accademico ho approfondito tematiche legate all’<strong>analisi dei segnali fisiologici</strong>, alla <strong>biomeccanica</strong> e all’uso di software di simulazione ed elaborazione dati. Parallelamente, sto consolidando competenze in <strong>programmazione</strong> e <strong>sviluppo di modelli predittivi</strong>, con l’intento di coniugare il rigore scientifico con la passione per lo sport e la ricerca applicata.
+        </p>
+        <ul class="facts">
+            <li>📍 Milano, IT</li>
+            <li>✉️ <a href="mailto:luca1.zanotto@gmail.com">luca1.zanotto@gmail.com</a></li>
+            <li>📞 <a href="tel:+393427550489">+39 3427550489</a></li>
+        </ul>
+      </section>
+
+
+      <section id="education" class="section">
+        <h2>Studi</h2>
+        <div class="timeline">
+          <article class="timeline-item">
+            <h3>Laurea Magistrale in Ingegneria Biomedica - Bioingegneria dell'Informazione</h3>
+            <p class="meta">Politecnico di Milano — 2023–2025</p>
+            <p>Tesi:</p>
+          </article>
+          <article class="timeline-item">
+            <h3>Laurea Triennale in Ingegneria Biomedica</h3>
+            <p class="meta">Politecnico di Milano — 2019–2023</p>
+            <p>Tesi: Analisi del movimento dei ballerini per il perfezionamento del gesto artistico e la prevenzione di infortuni.</p>
+            <p>Voto: 97/110</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <h2>Progetti</h2>
+        <div id="projectGrid" class="grid"></div>
+      </section>
+
+      <section id="contact" class="section">
+        <h2>Contatti</h2>
+        <form class="contact-form" id="contactForm" action="https://formspree.io/f/mnnboqle" method="POST">
+          <label>Nome
+            <input type="text" name="name" placeholder="Il tuo nome" required />
+          </label>
+          <label>Email
+            <input type="email" name="email" placeholder="tu@esempio.com" required />
+          </label>
+          <label>Messaggio
+            <textarea name="message" rows="5" placeholder="Scrivimi..." required></textarea>
+          </label>
+
+        <!-- Antispam semplice (honeypot) -->
+          <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+
+        <!-- Redirect/thanks opzionale -->
+        <!-- <input type="hidden" name="_redirect" value="https://tuosito/thanks.html"> -->
+
+          <button type="submit" class="btn primary">Invia</button>
+          <p id="formStatus" class="muted" aria-live="polite"></p>
+        </form>
+
+        <p class="contact-alt">Oppure scrivimi a <a href="mailto:luca1.zanotto@gmail.com">luca1.zanotto@gmail.com</a></p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> Luca Zanotto</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
