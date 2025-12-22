@@ -1,6 +1,4 @@
-// js/main-en.js
-
-// Mobile nav
+// Mobile navigation
 const menuBtn = document.getElementById('menuBtn');
 const nav = document.getElementById('nav');
 menuBtn?.addEventListener('click', () => {
@@ -11,55 +9,56 @@ menuBtn?.addEventListener('click', () => {
 // Year in footer
 document.getElementById('year').textContent = new Date().getFullYear();
 
-// Projects data (edit with your real projects)
+// Projects data
+// NOTE: Use link: null when there is no external link.
 const projects = [
   {
-  title: "Design and Evaluation of a Machine Learning Pipeline for Automated Gait Classification",
-  desc: "Master’s thesis project focused on the design, implementation, and evaluation of a Machine Learning pipeline for the automated classification of human gait (Cerebral Palsy and Down Syndrome). The work involves the extraction of biomechanical features from gait analysis data, the training and comparison of multiple classification models, and the evaluation of their performance. The goal is to develop an accurate, interpretable, and computationally efficient system, with potential clinical applications for supporting diagnosis and monitoring of gait disorders.",
-  tags: ["Python", "Machine Learning", "Gait Analysis"],
-  link: "#"
-  },  
+    title: "Design and evaluation of a Machine Learning pipeline for automated gait classification",
+    desc: "Master’s thesis focused on the design, implementation, and validation of an advanced Machine Learning pipeline for automated classification of human gait in healthy subjects and individuals affected by neurological and genetic disorders, particularly Cerebral Palsy and Down syndrome. The work covers the entire gait analysis data processing workflow, from data handling, cleaning, and normalization of biomechanical signals, to the engineering of a wide set of spatiotemporal, kinematic, and dynamic features, including symmetry indices, waveform similarity measures, and energetic parameters. The pipeline also includes feature selection and dimensionality reduction procedures, training, optimization, and systematic comparison of multiple supervised classification models, using cross-validation strategies and overfitting control. Model performance is evaluated using standard metrics (accuracy, precision, recall, F1-score, ROC-AUC) and statistical analyses, assessing the impact of different experimental configurations and control group compositions. The final goal is to develop a robust, interpretable, and computationally efficient system with potential clinical applicability as an objective support tool for diagnosis, gait pattern characterization, and long-term monitoring of disease progression.",
+    tags: ["Python", "Machine Learning", "Gait Analysis"],
+    link: null
+  },
   {
-    title: "Movement analysis in dancers for artistic performance enhancement and injury prevention",
-    desc: "Analysis of movements performed by dancers with different experience levels (Accademia della Scala, pre-academic training, and amateur) during plié, grand plié, and tendu. The ankle angle was monitored to identify differences between groups and to define a reference standard based on the most experienced dancer’s movement. The project was carried out using data analysis techniques in MATLAB to support both technical improvement and injury prevention.",
+    title: "Motion analysis in dancers for technical improvement and injury prevention",
+    desc: "The project analyzed movements of female dancers with different experience levels (La Scala Academy, pre-academic training, and amateur level) during plié, grand plié, and tendu executions. The ankle joint angle was monitored to identify differences between groups and to define a reference standard based on the movement of the most experienced dancer. Data analysis was performed using MATLAB, with the aim of supporting both technical improvement and injury prevention. This thesis work led to a peer-reviewed scientific publication, available at: https://ieeexplore.ieee.org/document/10164042",
     tags: ["MATLAB", "Data Analysis", "Biomechanics"],
     link: "https://ieeexplore.ieee.org/document/10164042"
   },
   {
-    title: "Biomechanical analysis of the basketball free throw via motion capture and simulation",
-    desc: "Recording of a free throw using two synchronized cameras with body markers. After frame extraction, markers were identified and the movement was reconstructed with MOKKA and OpenSim. Two variants were analyzed and compared: the classic free throw and the free throw with raised leg, evaluating the related biomechanical parameters.",
+    title: "Biomechanical analysis of basketball free throws using motion capture and simulation",
+    desc: "The project involved recording a basketball free throw using two synchronized cameras, with markers placed on the athlete’s body. After frame extraction, markers were identified and the movement reconstructed using MOKKA and OpenSim. Two techniques were analyzed and compared: standard free throw and free throw with raised leg, evaluating the associated biomechanical parameters.",
     tags: ["Motion Capture", "Mokka", "OpenSim", "Biomechanics"],
-    link: "#"
+    link: null
   },
   {
     title: "Deep learning for vocal tract segmentation from MRI data",
-    desc: "Computer vision project based on an annotated MRI dataset of the vocal tract. A U-Net network was implemented and trained for automatic segmentation of key anatomical components (upper and lower lip, soft palate, tongue, head, esophagus, and background), assessing the model’s accuracy to support clinical and research applications.",
+    desc: "Computer vision project based on a dataset of annotated MRI images of the vocal tract. A U-Net neural network was implemented and trained for automatic segmentation of the main anatomical components (upper and lower lip, soft palate, tongue, head, esophagus, and background). The goal was to evaluate the network’s accuracy in detailed anatomical reconstruction to support clinical and research studies.",
     tags: ["Python", "TensorFlow", "Keras", "Deep Learning"],
-    link: "#"
+    link: null
   },
   {
     title: "Machine learning model for urban flood prediction",
-    desc: "Evaluation of several machine learning models trained on a dataset including city topological information, historical rainfall data, and street flooding records. The goal was to build a predictive system estimating the probability of flooding in specific urban areas as a function of weather conditions and terrain morphology.",
+    desc: "Study of several machine learning models trained on a dataset containing city topology information, historical rainfall data, and records of urban flooding events. The objective was to develop a predictive system capable of estimating the probability of flooding in specific urban areas based on weather conditions and territorial morphology.",
     tags: ["Python", "Machine Learning", "Scikit-learn"],
-    link: "#"
+    link: null
   },
   {
-    title: "Automated segmentation of cardiac ventricles from MRI images",
-    desc: "Application of image analysis techniques to automatically segment cardiac ventricles from MRI sequences. Developed in MATLAB to support quantification and investigation of cardiac structures for diagnostic and research purposes.",
+    title: "Automatic segmentation of cardiac ventricles from MRI images",
+    desc: "Application of image processing techniques for automatic segmentation of cardiac ventricles from MRI sequences. The project was developed in MATLAB with the aim of supporting quantification and analysis of cardiac structures for diagnostic and research purposes.",
     tags: ["MATLAB", "Image Processing", "Medical Imaging"],
-    link: "#"
+    link: null
   },
   {
     title: "EEG signal analysis and hypnogram extraction for sleep studies",
-    desc: "Processing of sleep EEG signals in MATLAB with signal processing methods for automatic hypnogram extraction. The workflow enabled identification and classification of sleep stages to support clinical and research analyses.",
+    desc: "Processing of EEG signals recorded during sleep using MATLAB, applying signal processing techniques for automatic extraction of the hypnogram. The project enabled identification and classification of different sleep stages to support clinical and research analyses.",
     tags: ["MATLAB", "Signal Processing", "EEG"],
-    link: "#"
+    link: null
   },
   {
-    title: "Mockup development of a federated learning application for medical data analysis and clinical decision support",
-    desc: "Demonstrative mockup of a healthcare-oriented federated learning platform. The aim was to showcase a system integrating features for patients, physicians, and technicians, simulating distributed training of predictive models for clinical decision support without using real data.",
+    title: "Development of a federated learning application mockup for medical data analysis and clinical decision support",
+    desc: "Development of a demonstrative mockup for a federated learning system applied to the healthcare domain. The goal was to showcase a platform capable of integrating functionalities for patients, clinicians, and technicians, simulating distributed training of predictive models to support clinical decision-making, without using real data.",
     tags: ["Python", "Federated Learning", "Machine Learning"],
-    link: "#"
+    link: null
   }
 ];
 
@@ -69,9 +68,14 @@ if (grid) {
   projects.forEach((p, i) => {
     const card = document.createElement('article');
     card.className = 'card';
+
+    const titleHTML = p.link
+      ? `<a href="${p.link}" target="_blank" rel="noopener">${p.title}</a>`
+      : p.title;
+
     card.innerHTML = `
       <div>
-        <h3><a href="${p.link}" target="_blank" rel="noopener">${p.title}</a></h3>
+        <h3>${titleHTML}</h3>
         <p class="desc hidden" id="desc-${i}">${p.desc}</p>
         <button class="toggle-btn" data-target="desc-${i}">Read more</button>
       </div>
@@ -80,22 +84,19 @@ if (grid) {
     grid.appendChild(card);
   });
 
-  // "Read more" buttons
+  // "Read more" buttons listener
   document.querySelectorAll('.toggle-btn').forEach(btn => {
     btn.addEventListener('click', () => {
       const target = document.getElementById(btn.dataset.target);
 
-      // Close other open descriptions
       document.querySelectorAll('.desc').forEach(desc => {
         if (desc !== target) desc.classList.add('hidden');
       });
 
-      // Reset button labels
       document.querySelectorAll('.toggle-btn').forEach(b => {
         if (b !== btn) b.textContent = "Read more";
       });
 
-      // Toggle selected description
       target.classList.toggle('hidden');
       btn.textContent = target.classList.contains('hidden') ? "Read more" : "Hide";
     });
@@ -121,8 +122,6 @@ if (formEl) {
 
     try {
       const data = new FormData(formEl);
-
-      // Optional: simple honeypot
       const gotcha = data.get('_gotcha');
       if (gotcha) {
         submitBtn.disabled = false;
@@ -137,18 +136,18 @@ if (formEl) {
 
       if (res.ok) {
         formEl.reset();
-        if (statusEl) statusEl.textContent = 'Thanks! I will get back to you soon.';
+        if (statusEl) statusEl.textContent = 'Thank you! I will get back to you soon.';
       } else {
-        let msg = 'Oops, something went wrong. Please try again later.';
+        let msg = 'Something went wrong. Please try again later.';
         try {
           const err = await res.json();
-          if (err && err.errors && err.errors.length) {
+          if (err?.errors?.length) {
             msg = err.errors.map(e => e.message).join(' ');
           }
         } catch(_) {}
         if (statusEl) statusEl.textContent = msg;
       }
-    } catch (err) {
+    } catch {
       if (statusEl) statusEl.textContent = 'Network error. Please check your connection and try again.';
     } finally {
       submitBtn.disabled = false;
