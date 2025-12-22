@@ -12,6 +12,12 @@ document.getElementById('year').textContent = new Date().getFullYear();
 // Datos de proyectos (edita con tus proyectos reales)
 const projects = [
   {
+  title: "Diseño y evaluación de una pipeline de Machine Learning para la clasificación automática de la marcha",
+  desc: "Proyecto de tesis de máster centrado en el diseño, implementación y evaluación de una pipeline de Machine Learning para la clasificación automática de la marcha humana (Parálisis Cerebral y Síndrome de Down). El trabajo incluye la extracción de características biomecánicas a partir de datos de análisis de la marcha, el entrenamiento y la comparación de diferentes modelos de clasificación, y la evaluación de su rendimiento. El objetivo es desarrollar un sistema preciso, interpretable y computacionalmente eficiente, con posibles aplicaciones clínicas para apoyar el diagnóstico y el seguimiento de trastornos de la marcha.",
+  tags: ["Python", "Machine Learning", "Gait Analysis"],
+  link: "#"
+  },
+  {
     title: "Análisis del movimiento en bailarines para mejorar el rendimiento artístico y la prevención de lesiones",
     desc: "Análisis de movimientos realizados por bailarinas con distintos niveles de experiencia (Accademia della Scala, formación preacadémica y nivel amateur) durante plié, grand plié y tendu. Se monitorizó el ángulo del tobillo para identificar diferencias entre grupos y definir un estándar de referencia basado en el movimiento de la bailarina más experimentada. El proyecto se llevó a cabo con técnicas de análisis de datos en MATLAB para apoyar tanto la mejora técnica como la prevención de lesiones.",
     tags: ["MATLAB", "Análisis de datos", "Biomecánica"],

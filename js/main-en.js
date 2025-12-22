@@ -14,6 +14,12 @@ document.getElementById('year').textContent = new Date().getFullYear();
 // Projects data (edit with your real projects)
 const projects = [
   {
+  title: "Design and Evaluation of a Machine Learning Pipeline for Automated Gait Classification",
+  desc: "Master’s thesis project focused on the design, implementation, and evaluation of a Machine Learning pipeline for the automated classification of human gait (Cerebral Palsy and Down Syndrome). The work involves the extraction of biomechanical features from gait analysis data, the training and comparison of multiple classification models, and the evaluation of their performance. The goal is to develop an accurate, interpretable, and computationally efficient system, with potential clinical applications for supporting diagnosis and monitoring of gait disorders.",
+  tags: ["Python", "Machine Learning", "Gait Analysis"],
+  link: "#"
+  },  
+  {
     title: "Movement analysis in dancers for artistic performance enhancement and injury prevention",
     desc: "Analysis of movements performed by dancers with different experience levels (Accademia della Scala, pre-academic training, and amateur) during plié, grand plié, and tendu. The ankle angle was monitored to identify differences between groups and to define a reference standard based on the most experienced dancer’s movement. The project was carried out using data analysis techniques in MATLAB to support both technical improvement and injury prevention.",
     tags: ["MATLAB", "Data Analysis", "Biomechanics"],
